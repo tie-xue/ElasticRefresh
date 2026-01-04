@@ -1,5 +1,7 @@
 # ElasticRefresh
 
+[English](README.md) | [中文](README_CN.md)
+
 A pure Swift pull-to-refresh and load-more component with elastic animations for iOS.
 
 ## Features
